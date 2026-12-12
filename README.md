@@ -2,7 +2,7 @@
 
 A fine-tuned BERT-based classifier for detecting phishing URLs. Built on top of [`CrabInHoney/urlbert-tiny-v4-phishing-classifier`](https://huggingface.co/CrabInHoney/urlbert-tiny-v4-phishing-classifier) and trained on the [PhiUSIIL dataset](https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset) (235,795 URLs).
 
-The project goes beyond standard fine-tuning — it identifies and fixes **dataset bias** that caused the model to fail on real-world URLs, and tests **adversarial robustness** against evasion attacks.
+The project goes beyond standard fine-tuning - it identifies and fixes **dataset bias** that caused the model to fail on real-world URLs, and tests **adversarial robustness** against evasion attacks.
 
 ---
 
@@ -15,7 +15,7 @@ The project goes beyond standard fine-tuning — it identifies and fixes **datas
 | Fine-tuned + adversarial defense | 70.4% | 51.1% | 92% | 22 (39.3%) | 2 |
 | **Balanced (bias-corrected)** | **97.5%** | **92.6%** | **100%** | **2 (3.6%)** | **0** |
 
-Zero missed phishing in the best model — it errs on the side of caution (false positives) rather than missing real threats.
+Zero missed phishing in the best model - it errs on the side of caution (false positives) rather than missing real threats.
 
 ---
 
@@ -33,7 +33,7 @@ The root cause: structural shortcuts in the dataset.
 
 The model learned these shortcuts instead of genuine phishing patterns.
 
-**Fix:** targeted data augmentation — 36,500 corrective examples across 4 augmentation types, then 2 epochs of corrective fine-tuning starting from the already fine-tuned model.
+**Fix:** targeted data augmentation - 36,500 corrective examples across 4 augmentation types, then 2 epochs of corrective fine-tuning starting from the already fine-tuned model.
 
 ---
 
@@ -64,7 +64,7 @@ models/
 
 data/
   augmented_extra.csv    36,500 corrective training examples
-  raw/                   PhiUSIIL dataset (not in repo — download link below)
+  raw/                   PhiUSIIL dataset (not in repo - download link below)
   splits/                train/val/test CSVs (regenerate with 01_make_splits.py)
 
 results/
@@ -122,13 +122,13 @@ http://paypal-verify.xyz/login | ⚠ ФИШИНГ  98.21%   | ⚠ ФИШИНГ  
 ## Run Benchmarks
 
 ```bash
-# Labeled benchmark — 81 manually annotated real-world URLs, all 4 models
+# Labeled benchmark - 81 manually annotated real-world URLs, all 4 models
 python scripts/10_accuracy_test.py
 
-# Unseen URL test — 58 URLs outside training distribution, balanced model only
+# Unseen URL test - 58 URLs outside training distribution, balanced model only
 python scripts/11_unseen_test.py
 
-# Fresh 108-URL test — completely new URLs, all 4 models
+# Fresh 108-URL test - completely new URLs, all 4 models
 python scripts/14_fresh_test.py
 ```
 
@@ -136,11 +136,11 @@ python scripts/14_fresh_test.py
 
 ## Retrain from Scratch
 
-**Step 1 — Download the dataset:**
+**Step 1 - Download the dataset:**
 
 [PhiUSIIL Phishing URL Dataset](https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset) → place the CSV in `data/raw/PhiUSIIL_Phishing_URL_Dataset.csv`
 
-**Step 2 — Run the pipeline in order:**
+**Step 2 - Run the pipeline in order:**
 
 ```bash
 python scripts/01_make_splits.py
@@ -152,7 +152,7 @@ python scripts/06_make_adv_train.py
 python scripts/07_final_report.py
 ```
 
-**Step 3 — Generate bias-corrected model:**
+**Step 3 - Generate bias-corrected model:**
 
 ```bash
 python scripts/09_make_augment.py
