@@ -1,0 +1,39 @@
+{
+  "args": {
+    "epochs": 2,
+    "batch": 64,
+    "lr": 2e-05,
+    "max_train": 10000,
+    "max_val": 10000,
+    "extra_train": "data/augmented_extra.csv",
+    "base": "models/finetuned",
+    "out": "finetuned_balanced",
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": null,
+      "val_f1": 0.9983701979045402,
+      "val_auc": 0.9994907675404411,
+      "val_accuracy": 0.9986,
+      "sec": 0
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.4848042189716704,
+      "val_f1": 0.8601296810903798,
+      "val_auc": 0.9948422364631248,
+      "val_accuracy": 0.8943,
+      "sec": 552.3256680965424
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.15443533282726205,
+      "val_f1": 0.8663424891575765,
+      "val_auc": 0.9925626440171775,
+      "val_accuracy": 0.8983,
+      "sec": 552.2661402225494
+    }
+  ]
+}

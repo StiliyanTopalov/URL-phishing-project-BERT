@@ -1,0 +1,27 @@
+# Raw dataset — too large, download link in README
+data/raw/
+
+# Regeneratable split files (run 01_make_splits.py)
+data/splits/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Word temp files
+~$*
+
+# Intermediate document version
+Phishing_Report_Updated.docx
+
+# Claude Code settings
+.claude/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

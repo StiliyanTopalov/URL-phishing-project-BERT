@@ -1,0 +1,47 @@
+{
+  "args": {
+    "epochs": 3,
+    "batch": 64,
+    "lr": 5e-05,
+    "max_train": 0,
+    "max_val": 10000,
+    "extra_train": "",
+    "base": "models\\pretrained",
+    "out": "finetuned",
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": null,
+      "val_f1": 0.6515297286896287,
+      "val_auc": 0.7866455521367834,
+      "val_accuracy": 0.6378,
+      "sec": 0
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.03464116483573373,
+      "val_f1": 0.9976695408995572,
+      "val_auc": 0.9995300145862747,
+      "val_accuracy": 0.998,
+      "sec": 2373.3590471744537
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.011259093073015375,
+      "val_f1": 0.9981365012811554,
+      "val_auc": 0.9995245069447076,
+      "val_accuracy": 0.9984,
+      "sec": 4581.791006326675
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.009392542124932877,
+      "val_f1": 0.9983701979045402,
+      "val_auc": 0.9994907675404411,
+      "val_accuracy": 0.9986,
+      "sec": 2135.1962945461273
+    }
+  ]
+}

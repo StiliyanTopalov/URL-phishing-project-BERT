@@ -1,0 +1,31 @@
+{
+  "args": {
+    "epochs": 1,
+    "batch": 64,
+    "lr": 5e-05,
+    "max_train": 40000,
+    "max_val": 10000,
+    "extra_train": "results/adv_train.csv",
+    "base": "models/finetuned",
+    "out": "finetuned_adv",
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": null,
+      "val_f1": 0.9983701979045402,
+      "val_auc": 0.9994907675404411,
+      "val_accuracy": 0.9986,
+      "sec": 0
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.2317605003082048,
+      "val_f1": 0.9744071378257807,
+      "val_auc": 0.9949582641121383,
+      "val_accuracy": 0.9782,
+      "sec": 1118.0126247406006
+    }
+  ]
+}
